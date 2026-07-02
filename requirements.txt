@@ -1,0 +1,7 @@
+pgmpy>=1.0.0
+numpy
+pandas
+matplotlib
+networkx
+ipykernel
+jupyter
